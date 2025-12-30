@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Instagram</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #fafafa;
+    }
+
+    /* Top Bar */
+    .topbar {
+        background: #fff;
+        border-bottom: 1px solid #dbdbdb;
+        padding: 12px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-weight: bold;
+    }
+
+    .icons span {
+        margin-left: 12px;
+        cursor: pointer;
+    }
+
+    /* Stories */
+    .stories {
+        display: flex;
+        overflow-x: auto;
+        padding: 10px;
+        background: #fff;
+        border-bottom: 1px solid #dbdbdb;
+    }
+
+    .story {
+        text-align: center;
+        margin-right: 15px;
+        font-size: 12px;
+    }
+
+    .story-circle {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        background: linear-gradient(45deg, #f58529, #dd2a7b);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-weight: bold;
+        margin-bottom: 5px;
+    }
+
+    /* Post */
+    .post {
+        background: #fff;
+        margin-bottom: 20px;
+        border-bottom: 1px solid #dbdbdb;
+    }
+
+    .post-header {
+        padding: 10px;
+        font-weight: bold;
+    }
+
+    .post-image {
+        height: 300px;
+        background: #ccc;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #555;
+    }
+
+    .post-actions {
+        padding: 10px;
+        font-size: 18px;
+    }
+
+    .post-caption {
+        padding: 0 10px 10px;
+        font-size: 14px;
+    }
+
+    .username {
+        font-weight: bold;
+    }
+
+    /* Bottom Nav */
+    .bottom-nav {
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+        background: #fff;
+        border-top: 1px solid #dbdbdb;
+        display: flex;
+        justify-content: space-around;
+        padding: 10px 0;
+        font-size: 18px;
+    }
+</style>
+
+</head>
+<body>
+
+<!-- Top Bar -->
+<div class="topbar">
+    Instagram
+    <div class="icons">
+        <span>❤️</span>
+        <span>✉️</span>
+    </div>
+</div>
+
+<!-- Stories -->
+<div class="stories">
+    <div class="story">
+        <div class="story-circle">U1</div>
+        user1
+    </div>
+    <div class="story">
+        <div class="story-circle">U2</div>
+        user2
+    </div>
+    <div class="story">
+        <div class="story-circle">U3</div>
+        user3
+    </div>
+    <div class="story">
+        <div class="story-circle">U4</div>
+        user4
+    </div>
+</div>
+
+<!-- Post -->
+<div class="post">
+    <div class="post-header">user_one</div>
+    <div class="post-image">Post Image</div>
+    <div class="post-actions">
+        ❤️ 💬 ✈️ &nbsp;&nbsp;&nbsp; 🔖
+    </div>
+    <div class="post-caption">
+        <span class="username">user_one</span> Enjoying the sunset 🌅
+    </div>
+</div>
+
+<div class="post">
+    <div class="post-header">user_two</div>
+    <div class="post-image">Post Image</div>
+    <div class="post-actions">
+        ❤️ 💬 ✈️ &nbsp;&nbsp;&nbsp; 🔖
+    </div>
+    <div class="post-caption">
+        <span class="username">user_two</span> Travel vibes ✈️
+    </div>
+</div>
+
+<!-- Bottom Navigation -->
+<div class="bottom-nav">
+    <span>🏠</span>
+    <span>🔍</span>
+    <span>➕</span>
+    <span>🎥</span>
+    <span>👤</span>
+</div>
+
+</body>
+</html>
